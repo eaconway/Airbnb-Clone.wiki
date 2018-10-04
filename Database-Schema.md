@@ -11,8 +11,8 @@ column name| data type | details
 `host_rating`     | integer   | 
 `user_rating`     | integer   | not null
 `host_description`| integer   |
-`created_at       | date      | not null
-`updated_at       | date      | not null
+`created_at`       | date      | not null
+`updated_at`       | date      | not null
 
 - #user has many Home
 - #user has many home listing reviews (as a host) through home listings
@@ -42,9 +42,9 @@ column name| data type | details
 `Internet`        | boolean   | not null, default false
 `Washer`          | boolean   | not null, default false
 `Dryer`           | boolean   | not null, default false
-`host_id`        | integer   | not null
-`created_at       | date      | not null
-`updated_at       | date      | not null
+`host_id`         | integer   | not null
+`created_at`      | date      | not null
+`updated_at`      | date      | not null
 
 - index on `host_id`
 - #home belongs_to host
@@ -61,8 +61,8 @@ column name| data type | details
 `guest_id`        | integer   | not null
 `start_booking`   | date      | not null
 `end_booking`     | date      | not null
-`created_at       | date      | not null
-`updated_at       | date      | not null
+`created_at`      | date      | not null
+`updated_at`      | date      | not null
 
 - index on `home_id`
 - index on `guest_id`
@@ -81,8 +81,8 @@ column name| data type | details
 `title`           | string    | not null
 `body`            | text      | not null
 `review_rating`   | integer   | not null
-`created_at       | date      | not null
-`updated_at       | date      | not null
+`created_at`      | date      | not null
+`updated_at`      | date      | not null
 
 - index on `author_id`
 - index on `home_id`
@@ -113,8 +113,8 @@ column name| data type | details
 `guest_id`        | integer   | not null
 `home_id`         | integer   | not null
 `booking_id`      | integer   |
-`created_at       | date      | not null
-`updated_at       | date      | not null
+`created_at`      | date      | not null
+`updated_at`      | date      | not null
 
 
 ## Messages
@@ -124,6 +124,6 @@ column name| data type | details
 `id`              | integer   | not null, primary key
 `conversation_id` | integer   | not null
 `author_id`       | integer   | not null
-`created_at       | date      | not null
-`updated_at       | date      | not null
+`created_at`      | date      | not null
+`updated_at`      | date      | not null
 
