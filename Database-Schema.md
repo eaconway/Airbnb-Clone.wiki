@@ -102,7 +102,7 @@ column name| data type | details
 - #Favorites belongs to guest
 - #Favorites describes (belongs_to) home
 
-#BONUS
+# BONUS
 
 ## Conversation
 
