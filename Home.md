@@ -1,5 +1,5 @@
 Welcome to the Airbnb-Clone wiki!
 
-[Live](google.com)
+[Live](http://www.google.com)
 
 - [Schema](schema)
