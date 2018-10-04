@@ -52,6 +52,18 @@ column name| data type | details
 - #home has many guests through bookings
 - #home status will be [online, pending, offline]
 
+# Hostings
+column name| data type | details
+------------------|-----------|-------------
+`id`              | integer   | not null, primary key
+`host_id`         | integer   | not null
+`home_id`         | integer   | not null
+
+- index on host_id
+- index on home_id
+- #hosting belongs_to hosts
+- #hosting belongs_to homes
+
 ## Bookings
 
 column name| data type | details
