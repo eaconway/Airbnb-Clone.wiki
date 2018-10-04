@@ -42,11 +42,9 @@ column name| data type | details
 `Internet`        | boolean   | not null, default false
 `Washer`          | boolean   | not null, default false
 `Dryer`           | boolean   | not null, default false
-`host_id`         | integer   | not null
 `created_at`      | date      | not null
 `updated_at`      | date      | not null
 
-- index on `host_id`
 - #home belongs_to host
 - #home has many bookings
 - #home has many guests through bookings
