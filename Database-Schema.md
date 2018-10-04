@@ -8,11 +8,11 @@ column name| data type | details
 `username`        | string    | not null
 `email`           | string    | not null
 `password_digest` | integer   | not null
-`host_rating`     | integer   | 
-`user_rating`     | integer   | not null
+`host_rating`     | float     | 
+`user_rating`     | float     | not null
 `host_description`| integer   |
-`created_at`       | date      | not null
-`updated_at`       | date      | not null
+`created_at`      | date      | not null
+`updated_at`      | date      | not null
 
 - #user has many Home
 - #user has many home listing reviews (as a host) through home listings
@@ -79,7 +79,7 @@ column name| data type | details
 `author_id`       | integer   | not null
 `home_id`         | integer   | not null
 `title`           | string    | not null
-`body`            | text      | not null
+`body`            | text      |
 `review_rating`   | integer   | not null
 `created_at`      | date      | not null
 `updated_at`      | date      | not null
@@ -124,6 +124,7 @@ column name| data type | details
 `id`              | integer   | not null, primary key
 `conversation_id` | integer   | not null
 `author_id`       | integer   | not null
+`message`         | text      | not null
 `created_at`      | date      | not null
 `updated_at`      | date      | not null
 
