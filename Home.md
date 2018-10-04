@@ -2,4 +2,5 @@ Welcome to the Airbnb-Clone wiki!
 
 [Live](http://www.google.com)
 
-- [Schema](schema)
+- [Database Schema](Database Schema)
+- [State Schema](State Schema)
