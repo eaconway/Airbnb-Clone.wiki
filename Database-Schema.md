@@ -101,3 +101,29 @@ column name| data type | details
 - index on `home_id`
 - #Favorites belongs to guest
 - #Favorites describes (belongs_to) home
+
+#BONUS
+
+## Conversation
+
+column name| data type | details
+------------------|-----------|-------------
+`id`              | integer   | not null, primary key
+`host_id`         | integer   | not null
+`guest_id`        | integer   | not null
+`home_id`         | integer   | not null
+`booking_id`      | integer   |
+`created_at       | date      | not null
+`updated_at       | date      | not null
+
+
+## Messages
+
+column name| data type | details
+------------------|-----------|-------------
+`id`              | integer   | not null, primary key
+`conversation_id` | integer   | not null
+`author_id`       | integer   | not null
+`created_at       | date      | not null
+`updated_at       | date      | not null
+
