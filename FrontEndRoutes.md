@@ -29,7 +29,7 @@ Routes within App, in Main Component above, will render components between navba
     - Continue Search (ROUTE) - PATH: '/' (PROTECTED PATH)
         - Previous Search - Path: '/users/:userId/latestSearch'
     - AirbnAnime Plus - PATH: '/homes/:id'
-    - Recommended for you (cities)
+    - Recommended for you (cities) - PATH: '/' (PROTECTED PATH)
         - Konoha - PATH: '/search/:searchId'
         - Whole Cake Island - PATH: '/search/:searchId'
         - Saboady - PATH: '/search/:searchId'
@@ -48,7 +48,7 @@ Routes within App, in Main Component above, will render components between navba
     - Reviews
     - Host Profile - PATH: '/users/:hostId'
 
-- Bookings Content (ROUTE) - Path: '/bookings'
+- Bookings Content (ROUTE) - Path: '/bookings' (PROTECTED PATH)
     - Bookings form - PATH: '/bookings'
 
 #Bonus
