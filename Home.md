@@ -4,4 +4,4 @@ Welcome to the Airbnb-Clone wiki!
 
 - [Database Schema](DBSchema)
 - [State Schema](stateSchema)
-- [MVP List](MVP List)
+- [MVP List](MVPList)
