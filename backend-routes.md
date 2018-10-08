@@ -4,19 +4,19 @@
 -`GET /` `StaticPagesController#root`
 
 ## API Endpoints
-`Users`
+### `Users`
     - `POST /api/users` - SignUp
     - `POST /api/session` - SignIn
-        - render :show
+        - render show
     - `DELETE /api/session` - Logout
     - `PATCH /api/users` Update - password, email, Host_description
-        - render :show
+        - render show
     - `GET /api/users/:userId`
         - Res: {id, username}
 
-Homes
+### `Homes`
     - `POST /api/homes` - 'List a new home'
-        - Fields: address, house detail (beds, baths, bedrooms),
+        - Fields: address, house detail (beds, baths, bedrooms)
           house amenities (internet, washer, dryer)
         - On creation of new home, create new hosting
     - `PATCH /api/homes/:homeId` - update
@@ -28,35 +28,35 @@ Homes
         - Fields: address, house detail (beds, baths, bedrooms),
           house amenities (internet, washer, dryer)
 
-Hostings
+### `Hostings`
     - `GET /api/hostings/:userId/host' - get all homes listed by user
 
-Bookings
+### `Bookings`
 
-    - `POST /api/bookings` - create:
+    - `POST /api/bookings` - create
         - start_booking, end_booking
-    - `PATCH /api/bookings/:bookingId` - update:
+    - `PATCH /api/bookings/:bookingId` - update
         - Fields: start_booking, end_booking
-    - `DELETE /api/bookings/:bookingId` - delete:
+    - `DELETE /api/bookings/:bookingId` - delete
         - Cancel booking (Only before ending date)
 
-Reviews
-    - `POST /api/reviews` - create:
+### `Reviews`
+    - `POST /api/reviews` - create
         - title, body, homeId
     - `GET /api/reviews/:userId` - show all reviews for userId
     - `DELETE /api/reviews/:reviewId` - delete review
 
-Favorites
+### `Favorites`
     - `POST /api/likes` - create
     - `DELETE /api/likes/:likeId` - delete
 
 
-#####BONUS:
+## BONUS:
 
-Conversation
+### `Conversation`
     - `POST /api/converstaion` - create
 
-Messages
+### `Messages`
     - `POST /api/messages` - create
         - conversation Id, body
     - `DELETE /api/messages` - delete
