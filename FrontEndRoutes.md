@@ -7,24 +7,24 @@ Top-Level Components
         - Main Component
         - Footer
 
-- Header and Navbar (ROUTE) - Path: '/'
-    - Logo - Link to= '/'
-    - Search bar - Submit => Path: '/search/:searchId'
+- Header and Navbar (ROUTE) - Path: `/`
+    - Logo - Link to= `/`
+    - Search bar - Submit => Path: `/search/:searchId`
     - Nav
-        - Become a host - Link to='/newhome'
-        - Saved - Link to='/users/:userId/favorites'
-        - Trips - Link to='/users/:userId/trips'
-        - Messages - Link to='/messages'
-        - Help - Link to='/help'
-        - ProfileImg - Link to='/user/:userId/profile'
+        - Become a host - Link to=`/newhome`
+        - Saved - Link to=`/users/:userId/favorites`
+        - Trips - Link to=`/users/:userId/trips`
+        - Messages - Link to=`/messages`
+        - Help - Link to=`/help`
+        - ProfileImg - Link to=`/user/:userId/profile`
 
 Routes within App, in Main Component above, will render components between navbar and footer
 <Switch Routes>
 
-- Main Content (ROUTE) - Path: '/'
-    - Recommendations (ROUTE) - Path: '/' (PROTECTED PATH)
-        - homes - Path: '/homes'
-        - experiences - Path: '/experiences'
+- Main Content (ROUTE) - Path: `/`
+    - Recommendations (ROUTE) - Path: `/` (PROTECTED PATH)
+        - homes - Path: `/homes`
+        - experiences - Path: `/experiences`
         - restaurants - Path: '/restaurants'
     - Continue Search (ROUTE) - PATH: '/' (PROTECTED PATH)
         - Previous Search - Path: '/users/:userId/latestSearch'
