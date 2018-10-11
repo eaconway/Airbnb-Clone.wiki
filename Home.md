@@ -1,6 +1,6 @@
 Welcome to the Airbnb-Clone wiki!
 
-[Live](http://www.google.com)
+[Live](https://airbnanime.herokuapp.com/)
 
 - [Database Schema](DBSchema)
 - [State Schema](stateSchema)
