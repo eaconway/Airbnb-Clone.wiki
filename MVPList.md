@@ -18,11 +18,11 @@ Start - 10/9
 - Some homes can't be booked on particular days
 - Bookings can be cancelled
 
-**5. Reviews** (10/18 - 1 day)
+**5. Reviews** (10/16 - 1 day)
 - Users can leave reviews for homes
 - Later*- users can only review once, on a place they've already booked
 
-**6. Homes Search (By location) & Google Maps on Search** (10/17 - 2 days)
+**6. Homes Search (By location) & Google Maps on Search** (10/18 - 2 days)
 - Users can search homes by city
 - Users can see where homes are on a map
 - Users can click on homes to be directed to a homes show page
